@@ -5,6 +5,7 @@
 ./gradlew customFatJar
 ```
 You find the Jar here: `build/libs/crossecore-generator_20200201-0643.jar`
+> use JDK 11 to build
 
 # Usage
 
